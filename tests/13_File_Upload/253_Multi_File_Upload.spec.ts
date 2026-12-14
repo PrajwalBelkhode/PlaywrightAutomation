@@ -18,7 +18,7 @@ test.describe('Multi File upload', () =>{
             {
                 name: 'SS2.png',
                 mimeType: 'image/jpeg',
-                buffer: Buffer.from('Screenshot-1')
+                buffer: Buffer.from('Screenshot-2')
             }
 
             ]);
