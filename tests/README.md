@@ -21,23 +21,23 @@ This directory contains **74 automated end-to-end test specs** built with [Playw
 | # | Directory | Specs | Topics Covered | Notes |
 |---|-----------|------:|----------------|-------|
 | 01 | [`01_Basics`](./01_Basics) | 2 | Title check (`209.spec.ts`) and test annotations (`210_Test_Annotation.spec.ts`) | [README](./01_Basics/README.md) |
-| 02 | [`02_First_Tests`](./02_First_Tests) | 11 | Browser contexts, multi-page handling, manual contexts, context reuse + `Tasks/` | 8 lessons + 3 tasks |
-| 03 | [`03_Locators_Commands`](./03_Locators_Commands) | 11 | Navigation, referer, XPath, `getByRole`, CSS, `pressSequentially`, cookies + `Tasks/` | 9 lessons + 2 tasks |
-| 04 | [`04_Session_Storage`](./04_Session_Storage) | 2 | Capturing and reusing storage state across tests | `228`–`229` |
+| 02 | [`02_First_Tests`](./02_First_Tests) | 11 | Browser contexts, multi-page handling, manual contexts, context reuse + `Tasks/` | [README](./02_First_Tests/README.md) |
+| 03 | [`03_Locators_Commands`](./03_Locators_Commands) | 11 | Navigation, referer, XPath, `getByRole`, CSS, `pressSequentially`, cookies + `Tasks/` | [README](./03_Locators_Commands/README.md) |
+| 04 | [`04_Session_Storage`](./04_Session_Storage) | 2 | Capturing and reusing storage state across tests | [README](./04_Session_Storage/README.md) |
 | 05 | [`05_Allure-Reports`](./05_Allure-Reports) | 3 | Allure epics, features, stories, steps + `Tasks/` | [README](./05_Allure-Reports/README.md) |
-| 06 | [`06_Multiple_Elements`](./06_Multiple_Elements) | 2 | List iteration/filtering (`allInnerTexts`, `first()`) + `Tasks/QA_Form.spec.ts` | 1 lesson + 1 task |
+| 06 | [`06_Multiple_Elements`](./06_Multiple_Elements) | 2 | List iteration/filtering (`allInnerTexts`, `first()`) + `Tasks/QA_Form.spec.ts` | [README](./06_Multiple_Elements/README.md) |
 | 07 | [`07_WebTables`](./07_WebTables) | 7 | Static & dynamic tables, employee table, native & React-Select dropdowns | [readme](./07_WebTables/readme.md) |
-| 08 | [`08_Frames_iFrames`](./08_Frames_iFrames) | 4 | Single, multi, and nested iFrames (`frameLocator`) + `Tasks/` | 3 lessons + 1 task |
+| 08 | [`08_Frames_iFrames`](./08_Frames_iFrames) | 4 | Single, multi, and nested iFrames (`frameLocator`) + `Tasks/` | [README](./08_Frames_iFrames/README.md) |
 | 09 | [`09_Keyboard_Hover_Drag_Drop`](./09_Keyboard_Hover_Drag_Drop) | 6 | Keyboard events, hover menus, drag-and-drop (incl. Kanban), right-click + `Tasks/` | [README](./09_Keyboard_Hover_Drag_Drop/README.md) |
-| 10 | [`10_JS_Alerts`](./10_JS_Alerts) | 1 | JavaScript `alert()`, `confirm()`, and `prompt()` dialogs | `243` |
+| 10 | [`10_JS_Alerts`](./10_JS_Alerts) | 1 | JavaScript `alert()`, `confirm()`, and `prompt()` dialogs | [README](./10_JS_Alerts/README.md) |
 | 11 | [`11_Handle_SVG`](./11_Handle_SVG) | 4 | SVG locators, shapes, India map selection + `Tasks/Flipkart_SVG_Task.spec.ts` | [README](./11_Handle_SVG/README.md) |
 | 12 | [`12_Shadow_DOMs`](./12_Shadow_DOMs) | 2 | Open & closed shadow roots + `Tasks/Shadow-DOM-Exercise.spec.ts` | [README](./12_Shadow_DOMs/README.md) |
 | 13 | [`13_File_Upload`](./13_File_Upload) | 2 | Single & multi-file upload (`setInputFiles`, `Buffer`) + fixtures (`testdata.txt`, `SS1.png`, `SS2.png`) | [README](./13_File_Upload/README.md) |
-| 14 | [`14_File_Download`](./14_File_Download) | 1 | Dynamic & static downloads (`waitForEvent('download')`, `saveAs`) + `downloads/` | `254` |
-| 15 | [`15_Scroll_to_element`](./15_Scroll_to_element) | 1 | `scrollIntoViewIfNeeded()`, `window.scrollBy()`/`scrollTo()`, lazy loading with `expect.poll()` | `255` |
-| 16 | [`16_Expect_Assertions`](./16_Expect_Assertions) | 2 | Value, locator, soft (`expect.soft()`), negation, URL/title, and state assertions | `256`–`257` |
-| 17 | [`17_Hooks`](./17_Hooks) | 4 | Test annotations, `test.step()`, `beforeAll`/`beforeEach`/`afterEach`/`afterAll`, `test.describe.serial()` | `258`–`261` |
-| 18 | [`18_Data_Driven_Testing`](./18_Data_Driven_Testing) | 4 | Inline array, CSV (`csvReader.ts` + `login-data.csv`), and JSON (`registration-data.json`) DDT | `262`–`265` |
+| 14 | [`14_File_Download`](./14_File_Download) | 1 | Dynamic & static downloads (`waitForEvent('download')`, `saveAs`) + `downloads/` | [README](./14_File_Download/README.md) |
+| 15 | [`15_Scroll_to_element`](./15_Scroll_to_element) | 1 | `scrollIntoViewIfNeeded()`, `window.scrollBy()`/`scrollTo()`, lazy loading with `expect.poll()` | [README](./15_Scroll_to_element/README.md) |
+| 16 | [`16_Expect_Assertions`](./16_Expect_Assertions) | 2 | Value, locator, soft (`expect.soft()`), negation, URL/title, and state assertions | [README](./16_Expect_Assertions/README.md) |
+| 17 | [`17_Hooks`](./17_Hooks) | 4 | Test annotations, `test.step()`, `beforeAll`/`beforeEach`/`afterEach`/`afterAll`, `test.describe.serial()` | [README](./17_Hooks/README.md) |
+| 18 | [`18_Data_Driven_Testing`](./18_Data_Driven_Testing) | 4 | Inline array, CSV (`csvReader.ts` + `login-data.csv`), and JSON (`registration-data.json`) DDT | [README](./18_Data_Driven_Testing/README.md) |
 
 > **Note:** `17_Hooks/260_Test_Before_After.spec.ts` writes failure screenshots to `../out/`.
 

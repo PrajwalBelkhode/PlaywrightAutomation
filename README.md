@@ -14,27 +14,27 @@ Playwright/
 │   └── workflows/
 │       └── playwright.yml              # GitHub Actions CI pipeline
 ├── tests/
-│   ├── 01_Basics/                      # Basic tests and test annotations (has README.md)
+│   ├── 01_Basics/                      # Basic tests and test annotations
 │   ├── 02_First_Tests/                 # Browser contexts, multiple pages, and context reuse
 │   │   └── Tasks/
 │   ├── 03_Locators_Commands/           # CSS, XPath, GetByRole, cookies, and sequential keypresses
 │   │   └── Tasks/
 │   ├── 04_Session_Storage/             # Session storage capture and authentication reuse
-│   ├── 05_Allure-Reports/              # Rich Allure reports with metadata steps (has README.md)
+│   ├── 05_Allure-Reports/              # Rich Allure reports with metadata steps
 │   │   └── Tasks/
 │   ├── 06_Multiple_Elements/           # Handling and filtering lists of elements
 │   │   └── Tasks/
-│   ├── 07_WebTables/                   # Web table parsing, dynamic tables, dropdowns, select boxes (has readme.md)
+│   ├── 07_WebTables/                   # Web table parsing, dynamic tables, dropdowns, select boxes
 │   ├── 08_Frames_iFrames/              # Single, multi, and nested iFrame handling
 │   │   └── Tasks/
-│   ├── 09_Keyboard_Hover_Drag_Drop/    # Keyboard events, hover menus, drag-and-drop, right-click (has README.md)
+│   ├── 09_Keyboard_Hover_Drag_Drop/    # Keyboard events, hover menus, drag-and-drop, right-click
 │   │   └── Tasks/
 │   ├── 10_JS_Alerts/                   # JavaScript alert, confirm, and prompt dialogs
-│   ├── 11_Handle_SVG/                  # SVG element interaction and advanced map selection (has README.md)
+│   ├── 11_Handle_SVG/                  # SVG element interaction and advanced map selection
 │   │   └── Tasks/
-│   ├── 12_Shadow_DOMs/                 # Shadow DOM element access and closed shadow roots (has README.md)
+│   ├── 12_Shadow_DOMs/                 # Shadow DOM element access and closed shadow roots
 │   │   └── Tasks/
-│   ├── 13_File_Upload/                 # Single and multi-file upload with fixtures (has README.md)
+│   ├── 13_File_Upload/                 # Single and multi-file upload with fixtures
 │   ├── 14_File_Download/               # Dynamic and static file downloads
 │   │   └── downloads/                  # Saved download outputs
 │   ├── 15_Scroll_to_element/           # Scroll into view, window scrolling, and lazy loading
@@ -42,7 +42,7 @@ Playwright/
 │   ├── 17_Hooks/                       # Test annotations, steps, lifecycle hooks, and serial suites
 │   ├── 18_Data_Driven_Testing/         # Array, CSV, and JSON data-driven tests + csvReader.ts
 │   ├── *.spec.ts                       # Root-level standalone practice specs
-│   └── README.md
+│   └── README.md                       # Suite overview (every module 01–18 also has its own README)
 ├── utils/
 │   └── CustomTTAReporter.ts            # Custom HTML reporter (real-time dashboard with history)
 ├── auth/                               # Saved authentication / session state
